@@ -24,7 +24,13 @@ Anteprima locale: `python3 -m http.server 8099`.
 - Mobile-first: pensata per la scansione QR in verticale, dark mode automatica.
 - Vincolo accettato dal committente: tutta la pagina deve stare in UNA schermata su telefoni piccoli
   (test di riferimento 360x570, OnePlus One). Compatto tramite breakpoint su max-ALTEZZA (700px, 560px),
-  non sulla larghezza. Misurare con iframe + bottom dell'ultimo elemento, non con scrollHeight
-  (gonfiato da min-height:100svh). Non ridurre i bottoni sotto ~50px: sono i tap target primari.
+  non sulla larghezza. Tre tier: max-height 780 / 620 / 540px. Sui piu' corti si tolgono i sottotitoli
+  dei bottoni (.btn small), NON il footer: il footer e' il messaggio di ringraziamento per chi scansiona.
+  Misurare con iframe + max(bottom dei figli visibili di main), non scrollHeight (gonfiato da
+  min-height:100svh) ne' ultimo elemento (vale 0 se hidden). Basarsi su load+setTimeout(400): subito
+  dopo load le misure non sono stabilizzate. Target di riferimento 360x570 (OnePlus One con barra).
+- Bottoni in .actions: 1) La nostra petizione -> sites.google.com/view/nodatacentersanbovio/home-page
+  2) Seguici su Facebook 3) Iscriviti al Comitato (mailto). Petizione in cima perche' e' la CTA forte
+  e raggiunge lo stesso sito del secondo QR stampato sugli striscioni.
 - QR da stampare generati in `qr/` (ignorato da git): livello correzione H, testato con zxing-cpp.
 - Il token GitHub usato in questo workspace non puo creare repo ne gestire Pages (serve PAT con scopes `repo` + `admin:repo`/Pages).
