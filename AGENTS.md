@@ -29,8 +29,9 @@ Anteprima locale: `python3 -m http.server 8099`.
   Misurare con iframe + max(bottom dei figli visibili di main), non scrollHeight (gonfiato da
   min-height:100svh) ne' ultimo elemento (vale 0 se hidden). Basarsi su load+setTimeout(400): subito
   dopo load le misure non sono stabilizzate. Target di riferimento 360x570 (OnePlus One con barra).
-- Bottoni in .actions: 1) La nostra petizione -> sites.google.com/view/nodatacentersanbovio/home-page
-  2) Seguici su Facebook 3) Iscriviti al Comitato (mailto). Petizione in cima perche' e' la CTA forte
-  e raggiunge lo stesso sito del secondo QR stampato sugli striscioni.
+- Bottoni in .actions: 1) Assemblea pubblica (icona calendario) ->
+  sites.google.com/view/comitato-gamb-assemblea3dic/home-page, sottotitolo "Giovedi 3 dicembre"
+  2) Seguici su Facebook 3) Iscriviti al Comitato (mailto).
+  Sostituisce il precedente "La nostra petizione" (-> nodatacentersanbovio), rimosso su richiesta.
 - QR da stampare generati in `qr/` (ignorato da git): livello correzione H, testato con zxing-cpp.
 - Il token GitHub usato in questo workspace non puo creare repo ne gestire Pages (serve PAT con scopes `repo` + `admin:repo`/Pages).
